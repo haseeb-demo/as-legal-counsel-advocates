@@ -1,0 +1,134 @@
+{
+  "longitude": 74.2896383,
+  "input_id": "fc443c47-f698-410a-80f2-24f37d447971",
+  "link": "https://www.google.com/maps/place/AS.LEGAL+COUNSEL+%26ADVOCATES+%E2%9A%96%EF%B8%8F/data=!4m7!3m6!1s0x39191d375596f759:0xd9f885a905ce4a73!8m2!3d31.6197049!4d74.2896383!16s%2Fg%2F11_1wpvw8c!19sChIJWfeWVTcdGTkRc0rOBamF-Nk?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "15706450661447977587",
+  "title": "AS.LEGAL COUNSEL &ADVOCATES ⚖️",
+  "categories": [
+    "Family law attorney"
+  ],
+  "category": "Family law attorney",
+  "address": "Rajput park Shahdara town lahore AS.LEGAL COUNCEL &Advocates, ⚖️, Lahore, 54950, Pakistan",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 323 8306521",
+  "plus_code": "J79Q+VV Lahore, Pakistan",
+  "review_count": 0,
+  "review_rating": 0,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 31.6197049,
+  "longtitude": 74.2896383,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_eD-LKbb0AxUMvU6qudIYNVxAgxdD8YloCf-QNe6okSMmI9uSGwCyZbY7KJusHc99_bw763lpjp8w7pfI-jtjpJwxUbQNFJMparExdak8FUFSvcrPO-mIfXOb14ttwqNPfeadqd5uTn6L=w408-h725-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39191d375596f759:0xd9f885a905ce4a73",
+  "street_view_url": "",
+  "place_id": "ChIJWfeWVTcdGTkRc0rOBamF-Nk",
+  "images": [
+    {
+      "title": "All",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RL-nig1Q0MBOFOFfbwaHuljYkio7IxzHLtgLSsbyulM2KXSyLQt7OKrgdhXny0HkheBnp9933Xg_VvpzmKgPgYXXG1fztcgcuW7WXvW5UL9wC-VN_nWhVZQ8piXgzN_DY0SeBrlaTn7dZO=w224-h398-k-no"
+    },
+    {
+      "title": "Latest",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7cC1PfU95tT_yiNdkjqO1SrS--WPQI44LOzKtZcF3_AKOzHw2IxCeWKaIFsuM0nKgvqEPbf9hxMng-jqXbtWwACJXIW6L8yjW_k2hBtlWlJ6LOBKsGFhQwuw0D-r7E660jZjxM15lQVw=w224-h398-k-no"
+    },
+    {
+      "title": "Videos",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R24hKLSe0AAK1tOlXXspo8E9LnYtVlreXgJLTAuVDNeAgINByomesN0sVR9VL93Sjm76TyqrGfIYJ97pPUbnBLBTFiiWysc0aYZRSsFH6xrEtaWHAg1Qcf55HRPtwt2ftn0MmiZyNkto8=w224-h398-k-no"
+    },
+    {
+      "title": "By owner",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QIEdn0mBcVfXnqpQbLvkdnDGTFBbXk10cnpLOpeqlFbRtRhz11UTBz3hzn5I2QXFMHF1oDDGf_ovVrxI2mlYNe9yWp0QBXe8gvls286ISa0xCkqBshp8QG1LfMyuj67qnqY1_XA8kz8ihP=w224-h398-k-no"
+    }
+  ],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "112615600778939975242",
+    "name": "AS.LEGAL COUNSEL &ADVOCATES ⚖️ (Owner)",
+    "link": "https://www.google.com/maps/contrib/112615600778939975242"
+  },
+  "complete_address": {
+    "borough": "⚖️",
+    "street": "Rajput park Shahdara town lahore AS.LEGAL COUNCEL &Advocates",
+    "city": "Lahore",
+    "postal_code": "54950",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "from_the_business",
+      "name": "From the business",
+      "options": [
+        {
+          "name": "Identifies as women-owned",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "service_options",
+      "name": "Service options",
+      "options": [
+        {
+          "name": "Online appointments",
+          "enabled": true
+        },
+        {
+          "name": "Onsite services",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "amenities",
+      "name": "Amenities",
+      "options": [
+        {
+          "name": "Restroom",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "name": "Planning",
+      "options": [
+        {
+          "name": "Appointment required",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "parking",
+      "name": "Parking",
+      "options": [
+        {
+          "name": "Free street parking",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [],
+  "user_reviews_extended": null,
+  "emails": null
+}
